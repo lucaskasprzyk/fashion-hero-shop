@@ -66,6 +66,14 @@ export function CollectionView({ products, collectionName, initialSellerSlug }: 
     }
 
     switch (sort) {
+      case "featured":
+        /* Promoted products float to the top of whatever survived the filters —
+           the rest keep their original order. Filters always win over placement. */
+        result = [
+          ...result.filter((p) => p.promoted),
+          ...result.filter((p) => !p.promoted),
+        ];
+        break;
       case "price-asc":
         result = [...result].sort((a, b) => a.price - b.price);
         break;
