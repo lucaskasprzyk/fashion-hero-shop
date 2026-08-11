@@ -35,6 +35,8 @@ export interface Product {
   reviewCount: number;
   tags: string[];
   sellerId: string;
+  /* Seller paid for placement — must be disclosed on the card as "SPONSOROWANE" */
+  promoted?: boolean;
 }
 
 export interface Collection {

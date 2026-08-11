@@ -438,6 +438,7 @@ export const products: Product[] = [
     reviewCount: 123,
     tags: ["versatile", "cushioned", "daily-wear", "modern"],
     sellerId: "s1",
+    promoted: true,
     colors: [
       { name: "Black", hex: "#1a1a1a", image: "/images/products/product-1.jpg" },
       { name: "Stone", hex: "#c4b59a", image: "/images/products/product-8.jpg" },
@@ -815,6 +816,7 @@ export const products: Product[] = [
     reviewCount: 421,
     tags: ["easy-on", "breathable", "machine-washable", "lightweight"],
     sellerId: "s2",
+    promoted: true,
     colors: [
       { name: "Warm Sand", hex: "#c4b59a", image: "/images/products/product-15.jpg" },
       { name: "Jet Black", hex: "#1a1a1a", image: "/images/products/product-15.jpg" },
@@ -1613,6 +1615,7 @@ export const products: Product[] = [
     reviewCount: 156,
     tags: ["gym", "flat-sole", "stable", "cross-training"],
     sellerId: "s3",
+    promoted: true,
     colors: [
       { name: "Black", hex: "#1a1a1a", image: "/images/products/product-1.jpg" },
       { name: "Grey", hex: "#8a8a8a", image: "/images/products/product-8.jpg" },
